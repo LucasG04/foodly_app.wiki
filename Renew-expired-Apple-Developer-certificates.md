@@ -2,7 +2,7 @@
 
 Navigate to the `/ios` folder in this repo.
 
-Run `fastlane match nuke appstore`
+Run `fastlane match nuke distribution`
 
 Run `fastlane match appstore --username <appleid_username>`
 
